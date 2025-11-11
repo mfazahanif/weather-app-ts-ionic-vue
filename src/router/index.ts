@@ -1,16 +1,13 @@
 import { createRouter, createWebHistory } from '@ionic/vue-router';
 import { RouteRecordRaw } from 'vue-router';
-import HomePage from '../views/HomePage.vue'
+// import HomePage from '../views/HomePage.vue'
+import WeatherView from '@/components/WeatherView.vue';
 
 const routes: Array<RouteRecordRaw> = [
   {
-    path: '/',
-    redirect: '/home'
-  },
-  {
     path: '/home',
-    name: 'Home',
-    component: HomePage
+    name: 'WeatherView',
+    component: WeatherView
   }
 ]
 
